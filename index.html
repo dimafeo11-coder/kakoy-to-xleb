@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#17130f">
+  <title>Какой ты хлеб?</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand"><span class="brand-icon">🍞</span> ХЛЕБНЫЙ ТЕСТ</div>
+      <span class="tag">7 вопросов • 1 батон судьбы</span>
+    </header>
+
+    <section id="start-screen" class="screen active">
+      <div class="hero">
+        <div class="bread-art" aria-hidden="true">🥖</div>
+        <div class="sticker">НАУКА? НЕТ. ХЛЕБ.</div>
+        <h1>Какой ты<br><em>хлеб?</em></h1>
+        <p class="lead">Пройди тест и узнай, какой хлеб живёт у тебя внутри. Возможно, это вообще батон.</p>
+        <div class="mini-facts">
+          <span>🧠 Психология на дрожжах</span>
+          <span>⏱ ~1 минута</span>
+        </div>
+        <button id="start-btn" class="primary">ЗАМЕСИТЬ СУДЬБУ <span>→</span></button>
+        <p class="tiny">Результат научно не подтверждён, зато вкусный.</p>
+      </div>
+    </section>
+
+    <section id="quiz-screen" class="screen">
+      <div class="quiz-head">
+        <div class="eyebrow" id="question-counter">ВОПРОС 1 ИЗ 7</div>
+        <div class="progress"><div id="progress-fill"></div></div>
+      </div>
+      <h2 id="question-title"></h2>
+      <div id="answers" class="answers"></div>
+      <p class="tiny center">Выбирай сердцем. Или желудком.</p>
+    </section>
+
+    <section id="result-screen" class="screen">
+      <div class="result-card">
+        <div class="eyebrow">ТВОЯ ХЛЕБНАЯ ЛИЧНОСТЬ</div>
+        <div id="result-emoji" class="result-emoji">🍞</div>
+        <h2 id="result-name"></h2>
+        <p id="result-description" class="result-description"></p>
+        <div class="result-stamp">ОДОБРЕНО ПЕКАРНЕЙ</div>
+      </div>
+      <div class="result-actions">
+        <button id="share-btn" class="primary">ПОХВАСТАТЬСЯ РЕЗУЛЬТАТОМ ↗</button>
+        <button id="restart-btn" class="secondary">ПРОЙТИ ЕЩЁ РАЗ</button>
+      </div>
+      <p class="tiny center">Не спорь с результатом. Он уже поднялся.</p>
+    </section>
+    <footer>© КОМИТЕТ ПО ВОПРОСАМ БУЛОЧЕК</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
